@@ -45,6 +45,7 @@
 // }
 
 
+// With Two Parameter
 interface Addition{
     int add(int a, int b);
 }
