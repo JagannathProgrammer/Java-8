@@ -15,14 +15,42 @@
 
 
 // Example 2: With Lambda Expression
-interface Demo{    // creates an interface.
-    void show();   // declares an abstract method.
+// No Parameters
+
+// interface Demo{    // creates an interface.
+//     void show();   // declares an abstract method.
+// }
+// public class LambdaExpressionEXP {
+//     public static void main(String[] args) {
+//         Demo D = ()-> {   // creates a reference variable.
+//             System.out.println("Hello java 8");   // prints the message.
+//         };
+//         D.show();   // executes the implemented method.
+//     }
+// }
+
+// With One Parameter
+
+// interface Name{
+//     void show(String Name);
+// }
+// public class LambdaExpressionEXP{
+//     public static void main(String[] args) {
+//         Name N= Name->{
+//             System.out.println("Name: "+Name);
+//         };
+//         N.show("Jagannath");
+//     }
+
+// }
+
+
+interface Addition{
+    int add(int a, int b);
 }
-public class LambdaExpressionEXP {
+public class LambdaExpressionEXP{
     public static void main(String[] args) {
-        Demo D = ()-> {   // creates a reference variable.
-            System.out.println("Hello java 8");   // prints the message.
-        };
-        D.show();   // executes the implemented method.
+        Addition A=(a,b)->a+b;
+        System.out.println("Addition: "+A.add(10, 20));
     }
 }
